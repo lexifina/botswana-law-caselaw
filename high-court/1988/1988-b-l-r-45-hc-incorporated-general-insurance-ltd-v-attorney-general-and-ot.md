@@ -1,0 +1,31 @@
+---
+court: "High Court of Botswana"
+date: 1988-04-12
+number: "1988 B.L.R. 45 (HC)"
+url: "http://www.elaws.gov.bw/desplaylrpage.php?id=686&dsp=2"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "INCORPORATED GENERAL INSURANCE LTD v. ATTORNEY-GENERAL and Others 1988 BLR 45 (HC)"
+citation: "1988 B.L.R. 45 (HC)"
+judge: "Livesey Luke CJ"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170204223910/http://www.elaws.gov.bw/desplaylrpage.php?id=686&dsp=2"
+---
+
+# INCORPORATED GENERAL INSURANCE LTD v. ATTORNEY-GENERAL and Others 1988 BLR 45 (HC)
+
+1988 B.L.R. 45 (HC) (High Court of Botswana, 1988-04-12)
+
+Livesey Luke C.J. In an urgent application dated March 1988 the applicant, Incorporated General Insurance Limited, applied for an order of condonation and various other orders. The application is made under Ord. 7, r. 12 of the High Court Rules. B
+When the application came up for hearing on 30 March 1988, Mr. Pilane, learned counsel for the second respondent, raised a number of preliminary objections to the hearing of the application. His first preliminary objection was that the application was not properly before the court in so far as Ord. 7, r. 12 (2) had not been complied with.
+I shall proceed to deal with the first preliminary objection. It will be useful at this stage to set out the rule relied C on by Mr. Pilane. It reads:
+"12. (1) In urgent applications the court or a judge may dispense with the forms and service provided for in these rules and may dispose of such matter at such time and place and in such manner, and in accordance with such procedure (which shall as far as practicable be in terms of these rules) as to it seems meet. D
+(2) In every affidavit or petition filed in support of any application under subrule (1), the applicant shall set forth explicitly the circumstances which he avers render the matter urgent and the reasons why he claims that he could not be afforded substantial redress at a hearing in due course." E
+In his argument Mr. Pilane referred to the affidavit in support sworn to by one David Charles Burman on 16 March 1988. Learned attorney submitted that nowhere in that affidavit are the circumstances which the deponent avers render the matter urgent set forth, nor are any reasons given why the deponent claims that the applicant will not be afforded substantial redress at the hearing in due course. Learned attorney also referred to the certificate of urgency dated 29 March 1988 and signed by Miss Daphne Kgalaletso Tlhomelang, attorney for F the applicant. He submitted that although reasons for urgency are stated in that certificate, yet that did not fulfil the requirement that the reasons should be set forth in an affidavit.
+Miss Tlhomelang, learned counsel for the applicant, conceded that the affidavit in support did not set out the circumstances for urgency and the reasons why it is claimed that the applicant could not be afforded G substantial redress at the hearing in due course. She, however, stated that those requirements were spelt out in her certificate of urgency and submitted that that was sufficient compliance with Ord. 7, r. 12 (1) and (2).
+It is patently clear that Ord. 7, r. 12 (2) stipulates that an application under Ord. 7, r.12 (1) should be supported by an affidavit or petition. That subrule also spells out certain essential requirements which the affidavit or H petition should contain. The first requirement is that the applicant shall set forth explicitly the circumstances which he avers render the matter urgent. The second requirement is that the applicant shall set forth explicitly the reasons why he claims that he could not be afforded substantial redress at a hearing in due course. In my opinion these requirements are necessary and important in
+ order that the court may be in a position to decide whether the matter is sufficiently urgent to warrant the A exercise of the court's powers under subrule 12 (1). In my opinion those requirements are mandatory.
+Learned counsel for the applicant has conceded that the affidavit in support does not contain the two requirements stated above. One would have thought that with that concession that would be the end of the matter. But she further submitted that the certificate of urgency signed by her which contained those B requirements was a sufficient compliance with the subrule. It is necessary to point out that subrule (2) mentions "affidavit" or "petition". Nowhere in the rule is "certificate of urgency" mentioned. In my opinion an affidavit or a petition is a completely different document from a certificate. An affidavit is a document sworn on oath. According to Ord. 7, r. 3 (1) a petition shall be verified upon oath by or on behalf of the petitioner. On the other hand a certificate is a document not sworn under oath but merely signed by the maker certifying the C matters stated therein. Therefore a certificate cannot qualify as an affidavit or a petition, nor can it take the place of or command the same weight as an affidavit or a petition. The result is that the stipulated evidence providing the material which the court should take into consideration in deciding whether or not to grant the application is not before the court. D
+In view of the foregoing, I hold that the affidavit in support of the application does not comply with the provisions of Ord. 7, r. 12 (2). I also hold that the certificate of urgency signed by the applicant's attorney does not qualify as an affidavit or a petition and consequently cannot be called in aid to satisfy the requirements laid down in Ord. 7, r. 12 (2). In my judgment therefore the applicant has not complied with the provisions of Ord. 7, r. 12 (2). In the circumstances the application is not properly before this court and I consequently strike it out with E costs.
+This conclusion effectively disposes of the application. In the circumstances I do not consider it necessary to deal with the other grounds of preliminary objection raised by learned attorney for the second respondent. F
+Application dismissed with costs.
+S.M.M-L.
