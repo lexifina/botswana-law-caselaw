@@ -1,0 +1,20 @@
+---
+court: "High Court of Botswana"
+date: 1981-10-21
+number: "1982 (2) BLR 120 (HC)"
+url: "http://www.elaws.gov.bw/rep_export.php?id=2988&type=pdf"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "THE STATE v. TEBAGANO SEKWATI"
+citation: "1982 (2) BLR 120 (HC)"
+judge: "O'Brien Quinn CJ"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170224121240/http://www.elaws.gov.bw/rep_export.php?id=2988&type=pdf"
+---
+
+# THE STATE v. TEBAGANO SEKWATI
+
+1982 (2) BLR 120 (HC) (High Court of Botswana, 1981-10-21)
+
+O'Brien Quinn CJ.The accused was convicted by the Magistrate Grade I at Serowe on his own plea of escaping from lawful custody contrary to section 125 of the Penal Code, robbery contrary to section 296 as read with 297 (1) of Penal Code and driving a motor vehicle without a driver's licence contrary to section 30 (1) of the Road Traffic Act, and sentenced, on 10th September, 1981, to six months' imprisonment on the first count, six years' imprisonment on the second count and was fined P100 or 3 months' imprisonment in default on the third count; all the sentences being ordered to run concurrently. In addition, as the accused had had 8 months of a suspended sentence still in suspension the 8 months were activated and ordered to run consecutively to the 6 years' sentence.The accused had 8 previous convictions five of which were for House Breaking and Theft.The particulars of the robbery offence were that, on the night of 2nd September, 1981, the accused entered the house of a Mr A.C. Bernard of Marobela Ward, Serowe, hit him with a stick on the head knocking him to the ground while he was undressing, asked him to produce his car keys which were then shown to him, then used Mr Bernard's belts to tie his hands and legs together, pushed him on to the bed and gagged him with his pyjamas. The accused then took the car keys and drove away in Mr Bernard's car.This was a particularly serious offence and, having regard to the previous convictions of the accused, I consider that a sentence of 6 years' imprisonment was well merited.Offences of robbery are on the increase and I consider that severe sentences are called for in such cases particularly where weapons are used.The maximum prison sentence laid down for robbery under section 297 (1) of the Penal Code is 14 years while that for robbery while using an offensive weapon or using force against a person is life imprisonment with or without corporal punishment. O'BRIEN QUINN CJThe attention of all Magistrates is drawn to the terms of these sections and that Courts should bear in mind the prevalence and seriousness of such offences when trying cases involving robbery and, particularly, armed robbery. When passing sentence, Magistrates must bear in mind that one of the main objectives in sentencing criminals to imprisonment is the protection of the public and, even in the case of first offenders, persons found guilty of such offences as robbery and armed robbery should, depending on the circumstances of each case, be sentenced to long terms of imprisonment; even up to the maximum in very serious cases.In the instant case, while I consider that 6 years' imprisonment is a suitable sentence, the charge should have been laid under section 297 (2) not 297 (1) as an offensive weapon was used and the victim was struck on the head causing a wound 6 cms long on the scalp. Had the charge on the second count been laid under section (2) a considerably higher sentence should have been passed.Police prosecutors are advised that, in future, the most appropriate section, subsection and paragraph should always be used and such cases should be brought before the Court with the highest jurisdiction in the area where such offences occur.The sentence of six years' imprisonment on the second count is confirmed as are the other sentences and the
+
+activated suspended sentence.
