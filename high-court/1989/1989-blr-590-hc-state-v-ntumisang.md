@@ -1,0 +1,20 @@
+---
+court: "High Court of Botswana"
+date: 1989-11-12
+number: "1989 BLR 590 (HC)"
+url: "http://www.elaws.gov.bw/rep_export.php?id=640&type=pdf"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "STATE v. NTUMISANG"
+citation: "1989 BLR 590 (HC)"
+judge: "Aboagye J"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170224005810/http://www.elaws.gov.bw/rep_export.php?id=640&type=pdf"
+---
+
+# STATE v. NTUMISANG
+
+1989 BLR 590 (HC) (High Court of Botswana, 1989-11-12)
+
+Aboagye J. On 3 March 1989, the accused was convicted by the Acting Senior Magistrate at Palapye on 10 counts of housebreaking contrary to section 305 (1) of the Penal Code (Cap. 08:01) (1973 Rev.) and on 10 H corresponding counts of stealing contrary to section 276 of the same code. He was sentenced as follows:"Counts 1, 3,5,7,9, 11, 13, 15, 17, 19 - 7 years' imprisonment 3 strokes. The strokes to be administered after 14 days. Counts 2, 4, 6, 8, 10, 12, 14, .16, 18, 20 - 3 years' imprisonment. The prison terms to run concurrently, 4 years suspended for 2 years on condition that A the accused is not convicted of offence of which theft and dishonesty are elements."The elements which a judgment is expected to embrace are set out in section 288 of the Criminal Procedure and Evidence Act (Cap. 08:02) (1973 Rev.). The Section states: B "288. (1) Every such judgment shall be written by or under direction of the presiding officer of the court in the language of the court, and shall contain the point or points for determination, the decision thereon and the reasons for the decision, and shall be dated and signed by the presiding officer in open court at the time of pronouncing it.(2) In the case of a conviction, the judgment shall specify the offence of which, and the section of the Penal Code or C other law under which, the accused person is convicted, and the punishment to which he is sentenced.(3) In the case of an acquittal, the judgment shall state the offence of which the accused person is acquitted, and shall direct that he be set at liberty."Every count in an indictment or a summons is for the purpose of a judgment a separate and distinct charge. D See (i) Latham v. R. (1864) 5 B. &amp; S. 635; (ii) R. v. Bailey [1924] All E.R. Rep. 466, C.C.A.; (iii) R. v. Southern (1930) 22 Cr. App. R. 6, C.C.A. The head note of R. v. Bailey (supra) reads:"Where a prisoner is put on his trial on a number of counts in an indictment, each count alleging a distinct charge E against him, it is essential that the jury be directed that they must consider each count by itself and weigh with
+
+care the evidence referring to each charge, and that they must not supplement the evidence on one count by that relating to another."Where, therefore, an accused person is convicted on more than one count in an indictment or summons, the F judgment must satisfy the requirements of section 288 (2) of the Criminal Procedure and Evidence Act. In particular it must specify the sentence imposed on the accused in respect of each count.In the Nigerian case of Adeshina v. Police (1956) 1 F.S.C. 55 which was followed in the Gambian case of Charles Jow and Another v. Inspector- General of Police, Criminal AppealState v. Ntumisangs Nos. 33 and 34 of 1980, S.C., it was held that when an accused person has been convicted on more than one count by any G judgment which does not clearly state the sentence on each of the counts is wrong and will be quashed on appeal for uncertainty.I have no reason to depart from the authorities in the instant case. The learned magistrate obviously erred in not specifying the sentence on each of the charges on which the accused is convicted. All the convictions are H therefore invalid and I hereby quash them together with the purported sentences. The accused is acquitted and discharged on all the 20 counts.Accused acquittedand discharged.E.K.T.
