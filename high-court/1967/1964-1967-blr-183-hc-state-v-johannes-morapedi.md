@@ -1,0 +1,18 @@
+---
+court: "High Court of Botswana"
+date: 1967-02-08
+number: "1964-1967 BLR 183 (HC)"
+url: "http://www.elaws.gov.bw/rep_export.php?id=923&type=pdf"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "STATE v. JOHANNES MORAPEDI"
+citation: "1964-1967 BLR 183 (HC)"
+judge: "Thompson ACJ"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170223160936/http://www.elaws.gov.bw/rep_export.php?id=923&type=pdf"
+---
+
+# STATE v. JOHANNES MORAPEDI
+
+1964-1967 BLR 183 (HC) (High Court of Botswana, 1967-02-08)
+
+Thompson, Actg. C.J. The accused was charged with contravening section 302(a) of the Penal Code in that he "did break and enter the cinema bar of the Cumberland Hotel with intent to steal therein and did steal therein........". He was found guilty of receiving two packets of cigarettes and a half bottle of gin, knowing the same to have been stolen, in contravention of section 316(1).(The Court first considered whether the evidence supported the charge as originally laid under section 302(a) of the Penal Code. The Court held that there was not evidence to support the charge as the bar was a "shop" and not a building in terms of section 302(a) and since internal breaking only pertains to a building in terms of section 299 such internal breaking as must have occurred in this case was insufficient to satisfy the breaking requirement of section 302(a)).A further question arises as to whether a verdict of receiving is competent on a charge of breaking and entering. In this connection, the Magistrate relied on section 187(a) of the Criminal Procedure and Evidence Proclamation. That section opens with the words "when a person is charged with stealing...", and continues to provide for the alternative verdict of receiving. But, as was pointed out by Weston C.J. in Regina vs. Rantololoktane (Bechuanaland Law Reports 1964/1965, p.76), the offence created by section 302(a) is one single composite offence that of breaking and committing an offence - not1964- THOMPSON ACJtwo separate offences. It cannot be said therefore that the accused in this case was charged with stealing within the meaning of section 187(a) of the Criminal Procedure Proclamation. Section 179(1) of the Penal Code enacts that "when a person is charged with an offence consisting of several essential elements, a combination of some only of which constitutes a complete offence (hereinafter referred to as a minor offence) and such combination is proved but the remaining essential elements are not proved, he may be convicted of the minor offence although he was not charged with it". Thus on the charge sheet as framed, the accused was in jeopardy on a charge of stealing, although he was not charged with it. It is difficult to say, in the light of the italicized words, that the accused was charged with stealing, which is the prerequisite for section 187 of the Criminal Procedure Proclamation to come into operation. He was in fact not charged with stealing on the charge sheet as framed, despite the fact that he was in jeopardy on that charge, although not in terms so charged.For these reasons I set aside the conviction and sentence. The Magistrate made an order that certain exhibits identified as the property of the hotel, be returned to the hotel. As the evidence disclosed that the person entitled thereto, in terms of section 317 of the Criminal Procedure Proclamation, is the hotel, that order will stand.(Reported by J.M. WALKER State Counsel).
