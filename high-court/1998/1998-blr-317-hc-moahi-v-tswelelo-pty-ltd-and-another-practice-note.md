@@ -1,0 +1,23 @@
+---
+court: "High Court of Botswana"
+date: 1998-05-12
+number: "1998 BLR 317 (HC)"
+url: "http://www.elaws.gov.bw/desplaylrpage.php?id=1098&dsp=2"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "MOAHI v. TSWELELO (PTY) LTD and Another (PRACTICE NOTE)"
+citation: "1998 BLR 317 (HC)"
+judge: "Nganunu CJ"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170206212248/http://www.elaws.gov.bw/desplaylrpage.php?id=1098&dsp=2"
+---
+
+# MOAHI v. TSWELELO (PTY) LTD and Another (PRACTICE NOTE)
+
+1998 BLR 317 (HC) (High Court of Botswana, 1998-05-12)
+
+Nganunu C.J.:
+This is an application for an order to resuscitate a rule nisi that was granted in favour of the applicant on 7 November 1997. The record of this case shows that since the grant of the rule nisi there have been many postponements of the case when it was set down to confirm or discharge the rule but that rule itself was H extended until 28 November 1997, on which last date the case was postponed to 5 December 1997. On 5 December and on subsequent dates the case was postponed, but the rule was not extended. The deponent to the founding affidavit supporting this application states that he realized that the rule had not been extended all along only on 13 March
+ when the case was once more postponed. I need not go into further details of the postponements and the A reasons for them except to say that there were many such postponements after 5 December 1997 until this hearing on 30 March 1998.
+The sole reason why this application is necessary is that the attorney for the applicant forgot to request the court to extend the rule on 5 December 1997 and nothing was done on subsequent dates until this application. The B explanation for the omission to apply to court on 5 December to extend the rule is that the respondent's attorneys made a lengthy argument to try and discharge the rule and in those circumstances that the applicant's attorney forgot to extend the rule. The applicant's attorney however finally admitted that it is his mistake in omitting to extend the rule but he submitted that like any human being he forgot to do so. C
+The respondent has strenuously resisted the resuscitation of this rule on numerous grounds some of which are substantive. Such grounds include the legal ground that in law when such a rule lapses it could not be revived. Numerous authorities were quoted to support this proposition. The last ground advanced for resisting the application and the one which I propose to deal with is that the application to resuscitate the rule is made by the D applicant's attorney on his own and that there is no evidence that the applicant is involved in it. The attorney has sworn to the founding affidavit without stating that he does it on behalf of the applicant or has been authorized to do so. I have studied the affidavit supporting the application sworn to by Attorney Kanjabanga. There is nowhere in that affidavit that the attorney concerned speaks as if he is launching the application on behalf of the applicant or that he is authorized by the applicant to make this affidavit and there is no supporting E affidavit of the applicant. There has been no explanation in the affidavit or anywhere else why this application is not made by the litigant applicant rather than by the lawyer. It is one thing to take the view that as the attorney is in possession of the facts, he ought to make an affidavit in the case, but it is another for that attorney to take over F and make application in the case on his own without evidence that he does it on authority of the litigant. Here the point is well made that the application appears to have been made by the attorney on his own and there is no evidence that the applicant is involved albeit he will be the beneficiary. Attorneys for parties must not make their own interlocutory applications in a litigant's case which does not involve them other than in their professional capacity. They must not even appear to do so. That, I think, is wrong. For that reason I will dismiss the G application with costs, such costs to be paid by the attorney himself as the application was his own albeit for the benefit of his client. As this application is determined purely on a technical point the applicant is permitted, if he so wishes, to launch a proper application for any order he may be advised, in connection with the lapsed rule nisi and this failed application should not be a bar to him to do so. H
+E.K.T.
