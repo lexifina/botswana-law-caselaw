@@ -1,0 +1,34 @@
+---
+court: "High Court of Botswana"
+date: 1968-01-01
+number: "1968-1970 BLR 21 (HC)"
+url: "http://www.elaws.gov.bw/desplaylrpage.php?id=949&dsp=2"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "PINA MOTHONYANA v. THE STATE"
+citation: "1968-1970 BLR 21 (HC)"
+judge: "Maisels AC"
+date_basis: "year of the law report (day not stated)"
+archived_copy: "https://web.archive.org/web/20170207233644/http://www.elaws.gov.bw/desplaylrpage.php?id=949&dsp=2"
+---
+
+# PINA MOTHONYANA v. THE STATE
+
+1968-1970 BLR 21 (HC) (High Court of Botswana, 1968-01-01)
+
+(The Learned Judge considered the evidence and proceeded).
+
+The appeal originally came before me on the 13th May, 1968. The points then raised m appeal seemed to me to have no substance. They were, firstly, that the conviction was against the evidence and the weight of evidence; secondly, that the Magistrate erred in ruling that there was no other inference which could be drawn from the circumstantial evidence, except the one that pointed to the guilt of the appellant. I still think that these points are of no substance. It seems to me that the only verdict possible on the evidence was that the accused did intend to injure by causing a noxious substance to be administered to him by his mother. During the course of the appeal, however, I raised the question whether, in view of the fact that the charge stated that caustic soda was the noxious thing to be administered, it was possible to find the appellant guilty in view of the fact that it had not been established that caustic soda had been administered. The appeal was then adjourned in order to enable this point to be raised by the appellant.
+
+It was so raised, and the matter came before me again on the 29th July. It was conceded by counsel for the State, Mr. Walker, that there was a variance between the charge as framed and the evidence offered in proof of the charge, in that the charge as framed specified that caustic soda was the poison or noxious thing used, whereas the evidence does not establish that the noxious thing used was caustic soda. Mr. Walker, however, argued that the matter is covered in favour of the State by virtue of the provisions of section 158(3) of the Criminal Procedure and Evidence Proclamation. Section 158(1) provides:
+
+"Whenever, on the trial of any indictment or summons, there appears to be any variance between the statement therein and the evidence offered if proof of such statement, or if it appears that my words or particulars that ought to have been inserted in the indictment or summons have been ommitted, or that any words or particulars that ought to have been ommitted have been inserted......
+
+"The Court may at any time before judgment, if it considers that the making of the necessary amendment in the indictment or summons will not prejudice the accused in his defence, order that the indictment or summons be amended ...."
+
+Section 158(3) provides -
+
+"The fact that an indictment or summons has not been amended as provided in this section shall not, unless the Court has refused to allow the amendment, affect the validity of the proceedings thereunder."
+
+Presumably the State should have applied for an amendment to insert words such as "some noxious substance, to the prosecution unknown". When particulars are given they are part of the charge. This is certainly the case when particulars are given later, i.e. after a request for particulars and when the particulars are originally incorporated in the charge of the position is similar. c.f. R. vs. MAGIYA, 1959 (2) S.A. 709 (F.C.) at 711. In R. vs. BRUINS, 1944 A.D. 131 at p. 134-5, Tindall J. said "Now sec. 234 speaks of "any variance between the statement therein (i.e. the charge) and the evidence offered In proof of such statement". In Rex. v. Alexander, 1936 A.D., 445, the Court held that subsec. (3) of sec. 225 of the Union Act only comes into play where there is a slightly variance but no prejudice whatsoever to the accused, and that it cannot apply to a case where the variance is of importance nor can it apply to a case where the accused is or may be prejudiced by an amendment not having been made, discussed and decided on. Compare Rex. v. Dwarika, 1932 A.D. 335, per Curlewis, J.A. at p. 344. An instance of a case where there was a slight variance and subsec. (3) came into play is to be found in Rex. v. Mahomed, 1940 A. D. 96. But the present, in my opinion, is not such a case; here the nomen criminis is the same, but all the essential particulars of the offence shown by the evidence are entirely different from the particulars alleged in the charge." Section 225(3) of the South African Act referred to in this quotation is the same as our Section 158(3). In that case the charge, one of subborning perjury, alleged that the accused instigated a witness to swear falsely that the accused had not been present at an assault and the evidence indicated that the witness had been instigated to describe a sound which he had heard. It was pointed out by Tindall J.A. that "the real issue which the appellant had to meet on this count was that alleged in the charge. The issue whether he had persuaded (the witness) to lie as to the nature of the sound he had heard is an entirely different issue."
+
+There are a number of other cases in which the problem presently under consideration has been dealt with, for example, R. v. MATAKANE, 1948 (3) S.A. 384 A.D., R. v. DAVIDS, 1954 (4) S.A. 132 (C.P.D.) R. v. STANDBRIDGE, 1959 (3) S.A. 274. In all these cases the test adopted is that action under the provisions of Section 158(3) of the proclamation is only justified where the variance between the averment and proof is slight, and where it is clear that there could be no prejudice to the accused. In my judgment this is a case in which there is slight variance. The essence of the case is that a noxious thing was administered to the child. The accused gave no evidence at all. Her attorney admitted that the cause of the child's injuries may have been due to chemical poisoning. I find it difficult to see how the appellant was prejudiced by the mis-description of the noxious thing used, or the failure to prove that the noxious thing used was caustic soda. Moreover, in terms of section 11 of Act 35/1967, no conviction or sentence shall be set aside by the High Court by reason of any irregularity or defect in the record of the proceedings unless it appears to the High Court that a failure of justice has resulted therefrom. On the basis that there was an irregularity or defect in the proceedings in that the charge was not amended as it should have been, it does not appear to me that a failure of justice has resulted. It follows therefore that in my opinion the appeal against the conviction fails.
