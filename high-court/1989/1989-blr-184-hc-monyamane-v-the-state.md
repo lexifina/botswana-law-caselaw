@@ -1,0 +1,38 @@
+---
+court: "High Court of Botswana"
+date: 1989-06-14
+number: "1989 BLR 184 (HC)"
+url: "http://www.elaws.gov.bw/desplaylrpage.php?id=522&dsp=2"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "MONYAMANE v. THE STATE"
+citation: "1989 BLR 184 (HC)"
+judge: "Livesey Luke CJ"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170207063138/http://www.elaws.gov.bw/desplaylrpage.php?id=522&dsp=2"
+---
+
+# MONYAMANE v. THE STATE
+
+1989 BLR 184 (HC) (High Court of Botswana, 1989-06-14)
+
+Livesey Luke C.J. On the night of 14 June 1986 a car driven by the appellant was involved in a collision with a public service vehicle driven by one Spoil Madisakane on the Gaborone-Molepolole road. Both vehicles ended off the road. As a result of the accident one of the passengers in the public service vehicle died on the same night. In due course the appellant was charged with the offence of causing death by dangerous driving contrary to section 49 (a) of the Road Traffic Act (Cap. 69:01) (1973 Rev.). The trial was before the Magistrate's Court, Gaborone. C COn 3 December 1986 the magistrate convicted the appellant and sentenced him to a fine of P600 or three months' imprisonment. The appellant has appealed against conviction and sentence.
+The particulars of offence alleged inter alia that the appellant caused the death of Gabriel Ramoitoi Mojaboile by driving in a manner dangerous to other persons having regard to all the circumstances of the case including the D nature and the use of the road.
+In arguing the appeal, Mr. Segopolo, learned counsel for the appellant, submitted inter alia that a case of dangerous driving was not proved against the appellant and that the evidence led by the prosecution was unsatisfactory. At the end of Mr. Segopolo's argument, Mr. Rabasha, learned State Counsel, informed the court E that the State did not support the conviction.
+The State having conceded to the appeal, I do not consider it necessary to deal with the submissions of learned counsel in any detail. I would however make one or two pertinent observations.
+The paragraph under which the appellant was charged reads: F
+"49. Any person who causes the death of another person -
+(a) by the driving of a motor vehicle recklessly or at a speed or in a manner which is dangerous to other persons, having regard to all the circumstances of the case...
+shall be guilty of an offence and liable to a fine of P1000 and to imprisonment for 5 years." G
+There is no doubt that the offence created by the section is a serious one, and being a criminal offence it is the duty of the prosecution to prove each ingredient of the offence beyond reasonable doubt. An important ingredient of the offence relates to how the accused drove the vehicle. In this case it was alleged that the appellant drove the vehicle in a manner dangerous to other persons. It was therefore incumbent on the prosecution to lead evidence H from which it may reasonably be inferred that the manner of driving by the accused was dangerous to other persons in all the circumstances. It was also necessary to prove that the dangerous driving was the substantial cause of the death of the victim - although it need not be the sole cause. See R. v. Curphey (1957) 41 Cr. App. R. 78.
+ .
+In the instant case the evidence of the manner of driving was given by the driver of the public service vehicle A (hereafter referred to as "the driver") and two of his passengers. It is common cause that the driver was driving from Gaborone in the direction of Molepolole, and the appellant was driving in the opposite direction. According to the driver the accident occurred as a result of the appellant overtaking a vehicle also travelling from the Molepolole direction. The two passengers did not support that version. One said that the appellant's vehicle B was being driven in a zig zag manner but the driver and the other passenger did not support that version. The appellant's case was that the driver blinded him by putting on his headlights suddenly when the two vehicles were about to cross. He said that his vehicle was hit by the other vehicle. There was a dispute as to the point of impact, the driver claiming that he had driven his vehicle almost off the road in an attempt to avoid a collision, C when his vehicle was hit, and on the other hand, the appellant claiming that the point of impact was very close to the centre line.
+A police officer went to the scene on the day of the accident and drew a sketch plan. He said that he went to the scene with the appellant and also with the driver, apparently on different occasions, and each admitted that it was corrected. In normal circumstances the plan would have been of great assistance in resolving the dispute as to D the point of impact and would have provided other material relevant to the determination of the case. Unfortunately the plan was not drawn to scale and the distance from the point of impact indicated to either side of the road was not stated.
+There is no doubt that a sketch plan is of great value in such cases. A sketch plan would not be of much value unless it is drawn accurately and is a proper and accurate representation of the salient points of the scene E relative to the accident. The importance of preparing sketch plans accurately cannot therefore be over emphasized. And for a sketch plan to be accurate it is necessary among other things that it be drawn to scale. This requirement has been recognized by courts in many jurisdictions in dealing with such cases. Thus in the South African case of Kangaloo v. R. 1941 N.P.D. 16 where the accused was convicted of driving a motor truck negligently on a public road, it was held inter alia, on appeal, that in cases of that nature the existence of a plan F drawn to scale is often of very great value, and that there should also be some indication in the evidence of the dimensions of the vehicles involved. Similar views were expressed in another South African case, R. v. Stripp 1940 E.D.L. 29 where the accused was convicted of culpable homicide arising out of a motor accident. In delivering the judgment of the appellate court, Lansdown J.P. said inter alia at pp. 30 and 31; G
+"We are asked by the Crown, and the court below was asked, to say that the accused was responsible for the death of the unfortunate man who was killed on this occasion: a very important inquiry in which an accurate plan is most necessary. But there was submitted to the court below, and there is submitted to us, a 'rough sketch' drawn in manuscript by a police constable, H obviously not drawn to scale because the distances are grotesquely shown. In addition, some of the information conveyed is inaccurate and defective: for instance a most important point, namely the point X where the man who met his death was knocked down, has been misplaced upon it. . . .my point is that in an important matter of this sort a rough sketch is not enough, and we should have been furnished with a
+ proper plan drawn to scale, showing accurately and clearly the essential positions." A
+In the instant case the evidence of the witnesses who testified as to the manner in which the appellant was driving was conflicting and unsatisfactory. The sketch plan was inaccurate and unsatisfactory. In those circumstances the conviction cannot be allowed to stand and it must be set aside. B
+In the result I allow the appeal and set aside the conviction and sentence.
+Appeal allowed.
+Conviction and sentence
+set aside. C
+E.K.T.
