@@ -1,0 +1,41 @@
+---
+court: "High Court of Botswana"
+date: 1987-10-09
+number: "1987 BLR 473 (HC)"
+url: "http://www.elaws.gov.bw/desplaylrpage.php?id=1653&dsp=2"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "MOTHUPE v. MOGATUSI"
+citation: "1987 BLR 473 (HC)"
+judge: "Barrington-Jones Ag J"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170207105931/http://www.elaws.gov.bw/desplaylrpage.php?id=1653&dsp=2"
+---
+
+# MOTHUPE v. MOGATUSI
+
+1987 BLR 473 (HC) (High Court of Botswana, 1987-10-09)
+
+Barrington-Jones Ag. C.J. The appellant purchased a vehicle from the respondent in 1982, and it was the latter's evidence in the customary court that it was agreed between them that the appellant would purchase such vehicle for P850 in cash, or, if by instalments, the price would be P1,000. Whilst the appellant averred that the purchase D price offered and accepted was in the sum of P500. But it is, in any event, common cause that the appellant paid the respondent P500 in two instalments. The respondent sued the appellant in the customary court at Molepolole for the outstanding sum of P500, but such claim was dismissed by that court.
+The respondent later appealed to the magistrate's court, and in allowing the appeal on 4 E May 1987, the magistrate ordered that the appellant pay the remaining P500 to the respondent.
+The appellant, being dissatisfied with the decision of the magistrate, appealed to this court on 19 May 1987, on the grounds that in arriving at his decision, the magistrate had erred in rejecting the indisputable evidence of the appellant and his witnesses as to the agreed purchase price of the vehicle.
+That appeal was heard before this court on 21 September 1987, when Mr. Lupondwana F made his submissions in support of the aforementioned grounds.
+On the question of the written agreement made between the parties on 25 August 1982, Mr. Lupondwana cited Tswaing v. Van Schalkwyk 1979-80 B. L. R. 149 where the then Chief Justice held, inter alia, as stated in the headnote:
+"(ii) There is a strong presumption of liability against a person who signs a contract in a language which he understands. G
+(iii) But there is an onus upon the party relying on a contract, written in a language which the other party does not understand, to prove that the other party understood the contract."
+The learned Chief Justice went on to say at pp.151-2: H
+"A pleading to an averment that a party's signature to an agreement was obtained because of his inability to read and write,which states that the other party denies that it was so obtained, does not necessarily mean that the party pleading denies the ability of the opposite party's illiteracy. Such a pleading can also mean that though it is admitted that the party cannot read or write, his signature was not obtained because of this disability.
+ Such a pleading does not necessarily deny the averment of fact that the party cannot read or A write. I must hold therefore that on the pleadings the Defendant has not specifically denied the averment, and he must be taken to have admitted that the Plaintiff cannot read or write. There is however, in practice, a difference between a person who though he cannot read or write, understands the language in which a document is written, and one who does B not understand that language at all and cannot read or write it.
+The legal position of such a party to a contract was stated by the Privy Council in the case of Kwamin vs Kuffuor, Privy Council Appeal No. 94 of 1912 where Lord Kinnear, delivering the advice of the Committee said, 'But then when a person of full age signs a contract in his own language, his signature raises a presumption of liability so strong that it requires very distinct C and explicit averments indeed in order to subvert it. But there is no presumption that a native of Ashanti, who does not understand English and cannot read or write, has appreciated the meaning and effect of an English legal instrument because he is alleged to have set his mark to it by way of signature. That raises a question of fact, to be decided like other such questions upon evidence.' D
+Subsequent cases have shown that in such cases the burden is on the party relying on the document to prove as a fact that the contents of the document were interpreted to the other party in a languag that he understands, and that that party understood the meaning and effect of that document before appending his mark or signature to that document. The scope for the application of this rule in Botswana is limited by the fact that both English and E Setswana are used extensively in commercial transactions. The document relied on by the Defendant herein, however, was made in the English Language only, and the Court would have applied this rule, if it was established to the Court's satisfaction, that the Plaintiff does not understand the English Language.''
+In this appeal, the agreement which grounded the action is in the Setswana language F which was the language used in the proceedings in the customary court; and it is thus appropriate to mention here that in his evidence in that court the appellant said that he did not know the type of car because "I don't know how to read'' but he went on to add:
+"There is a paper in which I have signed thinking that I am signing for the car to be mine. I G don't have the (? a) copy of it.''
+However, in the appeal proceedings in the magistrate's court the appellant is recorded as saying: "I deny that I ever entered into the agreement described by the respondent.''
+Now whilst it is true that the appellant's two witnesses told the customary court that they H had heard the respondent offer the vehicle for sale to the appellant for P500; it is, I believe, significant that when cross-examined in that court the second witness for the appellant said: "He did'nt show me the paper like this one which is in Court. It is my first time to see this paper.''
+It thus becomes apparent that there is a contradiction in the evidence of the appellant in the customary court, as contrasted with his testimony in the magistrate's court. He having admitted in the former forum that there was a
+ paper that he had signed but that he had thought he was signing for the car to be his; A and his complete denial in the latter forum that he had ever entered into the agreement described by the respondent.
+I therefore apprehend that the magistrate being mindful of the aforesaid contradiction, and that the appellant's witnesses had made it clear in the lower court that they knew nothing of such written agreement, and thus could not speak to it; concluded that the appellant had, in fact, signed the agreement, and that he well knew of its contents. B
+The agreement dated 25 August 1982, entered into between the parties is in Setswana, and the translation makes it evident that it is in clear and unequivocal terms providing for the appellant to purchase the vehicle in cash in the sum of P850, but if in instalments, the price would be P1,000.
+So that on the authority of Tswaing's case (supra) and Kwamin v. Kuffuor (supra) I find C that the agreement being in Setswana (the language of both parties) raises a presumption so strong that it requires very distinct and explicit averments in order to subvert it. Here, there are no such distinct and explicit averments. I say that because the evidence of the appellant's witnesses in the lower court take the matter of the written agreement no further; and whilst the appellant told the lower court that he could not read, he never testified either before the customary court or the magistrate's court that D he was completely illiterate. Those factors persuade me that on a balance of probabilities the appellant was, in fact, fully cognizant at all times of the terms of the written agreement which was entered into, and signed by both parties on 25 August 1982.
+It is in the light of those findings that I uphold the magistrate's judgment, and dismiss the E appeal. In the result therefore, the appellant must pay the respondent the outstanding sum of P500.
+Appeal dismissed.
+E. K. T. F
