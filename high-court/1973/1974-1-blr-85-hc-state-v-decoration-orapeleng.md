@@ -1,0 +1,20 @@
+---
+court: "High Court of Botswana"
+date: 1973-11-08
+number: "1974 (1) BLR 85 (HC)"
+url: "http://www.elaws.gov.bw/rep_export.php?id=1655&type=pdf"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "STATE v. DECORATION ORAPELENG"
+citation: "1974 (1) BLR 85 (HC)"
+judge: "Rooney J"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170223135800/http://www.elaws.gov.bw/rep_export.php?id=1655&type=pdf"
+---
+
+# STATE v. DECORATION ORAPELENG
+
+1974 (1) BLR 85 (HC) (High Court of Botswana, 1973-11-08)
+
+Rooney, J.On 5th September, 1973, the Accused was charged with "behaving upon a public road in a manner c/s 50 (1) (3) Cap. 168 Vol. IV of the Laws likely to cause danger to himself." The particulars of the charge read as follows-"Decoration Orapeleng on or about the 18th May, 1973, at or near Botshabelo Location at Selebi-Pikwe in the Serowe Magisterial District did behave in a manner likely to cause danger to himself along public road when BX 500A was approaching him on the same Main Public road."Although the particulars are not very specific as to what the Accused had done to merit prosecution, he nonetheless pleaded guilty. The Prosecutor in outlining the facts of the case, referred to an incident on 18th May, 1973, when it was said that the Accused walked on a public road in front of a police vehicle. Although the constable who was driving blew his hooter several times to warn the Accused to give way, he did not do so and continued to walk in the middle of the road blocking the passage of the vehicle. Eventually the constable alighted from the vehicle and approached the Accused to find out what was wrong with him. The latter gave no reason for his unusual behaviour. He was promptly arrested and not released until the following day.While it is probable that as the alleged offence was committed in his presence, the constable, being a peace officer, had a right to arrest the1974 (1) BLR p86ROONEY JAccused under section 26 of the Criminal Procedure and Evidence Proclamation (Cap. 18), I consider that this was a high handed and totally unnecessary procedure in the circumstances. The offence, however irritating, could not be regarded as of so serious a character that the attendance of the Accused before a Court could not have been procured by other means. Indeed, I am not satisfied that the purpose of arresting the Accused was to bring him before a Court because in the event he was released, and the case which had occasioned the arrest remained dormant for a period of three months. I would like to remark in this connexion that where a person is arrested and not released by reason that no charge is to be brought against him, section 3 (2) of Cap. 18 obliges the police to bring him before a Subordinate Court as soon as possible upon a charge of an offence.For this offence the Magistrate sentenced the Accused to 14 days' imprisonment, but suspended it for 6 months on condition that during the period of suspension the Accused is not convicted of a similar offence. I do not know what offence could be regarded as similar to that which led to this conviction. Such a vague condition attached to the suspension of a sentence has no practical effect.The Magistrate was under the impression that imprisonment was a lawful punishment for this offence. It is not so. The penalty provided for an infringement of section 50 (3) of the Motor Vehicle and Road Traffic Proclamation (Cap. 168) is that set out in section 52. This being a first offence the maximum penalty was a fine not exceeding R20.00 The sentence cannot therefore be allowed to stand.I have decided that justice will be done to the Accused if the conviction is also set
+
+aside, and I make an Order under section 35 of the Penal Code that, having regard to the trivial nature of the offence, it is inexpedient to inflict any punishment, and without proceeding to conviction, I make an Order dismissing the charge.
