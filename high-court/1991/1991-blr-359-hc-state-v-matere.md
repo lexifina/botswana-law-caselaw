@@ -1,0 +1,74 @@
+---
+court: "High Court of Botswana"
+date: 1991-08-12
+number: "1991 BLR 359 (HC)"
+url: "http://www.elaws.gov.bw/rep_export.php?id=2666&type=pdf"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "STATE v. MATERE"
+citation: "1991 BLR 359 (HC)"
+judge: "November 15, 1991"
+date_basis: "date of delivery stated in the judgment"
+archived_copy: "https://web.archive.org/web/20170223183750/http://www.elaws.gov.bw/rep_export.php?id=2666&type=pdf"
+---
+
+# STATE v. MATERE
+
+1991 BLR 359 (HC) (High Court of Botswana, 1991-08-12)
+
+Gyeke-Dako Ag.C.J. On 18 October 1991, I declared the trial of the accused in this case a nullity and discharged him on both counts on which he was arraigned and tried before the chief magistrate, G Gaborone. I reserved my reasons for acting as I did, and I now give them. I must say at once that in view of the ultimate conclusions reached by this court, I find it unnecessary and indeed unwise to make any comment on the merits of the case. This judgment is therefore confined to the jurisdictional competence of the learned chief magistrate to try the accused for the offences spelt out in the summons. H Briefly stated, the accused was charged and tried by the chief magistrate, Gaborone, on a summons containing two counts. Count 1 charged him with the offence of official corruption in contravention of section 99 (b) of the Penal Code (Cap. 08:01). The particulars of offence as reflected in the summons are in the following terms: A "The Accused person, Kebakile Matere on 26th July, 1990 at or near Gaborone, in the Gaborone Administrative District, in the Republic of Botswana, corruptly gave one Charles Ramatsitle, a person employed in the Public Service as a Prison Officer (State Prisons) the sum of P100 to induce the said Charles Ramatsitle, to give him (accused) the following prisoners' file and records:
+
+B Prisoner's file for Steve Bernett
+Prisoner's file for Theodore Hermansen
+Prisoner's file for Johannes Muzi Zitha
+Prisoner's file for Lennox Malixole
+all the above-named being South African convicts at the Gaborone State prisons."
+C In Count 2, the accused was charged with obtaining documents or information intended to be directly useful to a foreign power, contrary to section 3 (c) of the National Security Act (Cap. 23:01). The particulars of this offence are as follows:
+D "The Accused person Kebakile Matere, on 27th July, 1990 at or near Gaborone, in the Gaborone Administrative District, in the Republic of Botswana did obtain documents or information on four (4) convicted South African Nationals namely:
+Steve Bernett
+Theodore Hermansen
+Johannes Muzi Zitha, and
+E Lennox Malixole
+all serving various sentences of imprisonment at the Gaborone State Prison, documents or information intended to be directly useful for the purposes of arranging for their rescue from prison custody and detention by a South African F Government agency in South Africa; an act which is prejudicial to the interests of Botswana."
+Section 99 (b) of the Penal Code under which count 1 was framed provides that:
+"Any person who-
+G (b) corruptly gives, confers, or procures, or promises or offers to give or confer, or to produce or attempt to produce, to, upon, or for any person employed in the public service, or to, upon, or for any other person, any property or benefit of any kind on account of any such act or omission on the part of the person so employed,
+H is guilty of an offence and is liable to imprisonment for a term not exceeding three years." (The emphasis is mine.)
+Section 3 (c) of the National Security Act (Cap. 23:01) which the accused was alleged to have contravened makes it an offence for:
+"Any person who, for any purpose prejudicial to the safety or interests of Botswana -
+
+ (c) obtains, collects, records, publishes or communicates in whatever manner to any other person any secret A official codes, password, sketch, plan, model, note, document, article or information that is calculated to be or might be or is intended to be directly or indirectly useful to a foreign power or disaffected person; ...
+shall be guilty of an offence and liable on conviction to a term of imprisonment not exceeding 30 years." (The emphasis is mine.) B
+The jurisdiction of a chief magistrate over criminal offences is spelt out in section 60 (1) of the Magistrates' Courts Act (Cap. 04:04) in the following terms:
+"A Chief Magistrate and a Senior Magistrate shall have jurisdiction to try any offence, excepting an offence which is C punishable by death or imprisonment in excess of 21 years, and any conspiracy or attempt to commit or the counselling or procuring the commission of any such offence:
+Provided that a Chief Magistrate or Senior Magistrate may try any offence under sections 141, 142, 143, 147, 227, 292 (2), 293 (2) and 326 of the Penal Code and any conspiracy or attempt to commit any such offence, or the D counselling or procuring of the commission of any such offence."
+Mr. Pilane, learned counsel for the accused, had no quarrel with the learned chief magistrate's assumption of jurisdiction over the offence of official corruption stated in count 1 for which a E maximum punishment of three years' imprisonment is prescribed.
+The gravamen of his argument was that since the maximum prison term prescribed for an offence under section 3 (c) of the National Security Act is one of 30 years and as the offence created under the section falls outside the proviso to section 60 (1) of the Magistrates' Courts Act supra, there was F a definite usurpation of jurisdiction on the part of the chief magistrate in proceeding to try and convict the accused for this offence. I entirely agree with this submission.
+In my view, an inferior court, such as the magistrate's court in the instant case, can only have and exercise such jurisdiction as is specifically conferred on it by the Act of Parliament constituting the G court. As Lord Pearce observed in Anisminic Ltd. v. Foreign Compensation Commission [1969] 2 A.C. 147 at p. 194f:
+"It would lead to an absurd situation if a tribunal, having been given a circumscribed area of inquiry, carved out from the general jurisdiction of the courts, were entitled of its own motion to extend that area by misconstruing the limits H of its mandate to inquire and decide as set out in the Act of Parliament."
+In my
+
+judgment, the jurisdiction of any court is the power to hear and determine the subject-matter in controversy between parties to a suit. A court is therefore said to be of competent jurisdiction with regard to a suit or other A proceedings when it has power to hear or determine it or exercise any judicial power therein. There is however a distinction between an order or judgment which a court is not competent to make, and an order which, even if erroneous in law or fact, is within the court's competency. For where there is no jurisdiction the proceedings are coram non judice and any order or orders made thereunder would obviously be of no effect and void ab initio. But where a court clothed with B competent jurisdiction makes an erroneous order that order is appealable.
+In his speech in R. v. Governor of Brixton Prison; Ex parte Kwesi Armah [1968] A.C. 192, H.L. in which the House of Lords granted habeas corpus on the ground that the evidence produced by the Government of Ghana did not satisfy the test of raising a "strong or probable presumption" of guilt within the meaning of the English Fugitive Offenders Act, 1881 (44 &amp; 45 Vict. c. 69), Lord Reid said C at p. 234a-b:
+"If a magistrate or any other tribunal has jurisdiction to enter on the inquiry and to decide a particular issue, and there is no irregularity in the procedure, he does not destroy his jurisdiction by reaching a wrong decision. If he has jurisdiction to go right he has jurisdiction to go wrong. Neither an error in fact nor an error in law will destroy his D jurisdiction."
+See also R. v. Nat Bell Liquors Ltd. [1922] 2 A.C. 128, P.C.; Baldwin &amp; Francis Ltd. v. Patents Appeal Tribunal [1959] A.C. 663 per Lord Denning and R. v. Bolton (1841) 1 Q.B. 66.
+E In the Anisminic case (supra), Lord Reid states the circumstances in which a statutory tribunal which has jurisdiction to embark upon an inquiry may lose the power to give a binding decision. He said at p. 171c-e:
+"It has sometimes been said that it is only where a tribunal acts without jurisdiction that its decision is a nullity. But F in such cases the word 'jurisdiction' has been used in a very wide sense, and I have come to the conclusion that it is better not to use the term except in the narrow and original sense of the tribunal being entitled to enter on the inquiry in question. But there are many cases where, although the tribunal had jurisdiction to enter on the inquiry, it has done or failed to do something in the course of the inquiry which is of such a nature that its decision is a nullity. G It may have given its decision in bad faith. It may have made a decision which it had no power to make. It may have failed in the course of the inquiry to comply with the requirements of natural justice. It may in perfect good faith have misconstrued the provisions giving it power to act so that it failed to deal with the question remitted to it and H decided some question which was not remitted to it. It may
+
+have refused to take into account something which it was required to take into account. Or it may have based its decision on some matter which, under the provisions setting it up, it had no right to take into account. I do not intend this list to be exhaustive. But if it decides a question remitted to it for decision without committing any of these errors, it is as much entitled to decide that question wrongly as it is to decide it rightly." See also R. v. Fulham, Hammersmith and Kensington Rent Tribunal; Ex parte Hierowski [1953] 2 A Q.B. 147; Board of Trustees of the Maradana Mosque v. Mahmud [1967] 1 A.C. 13, P.C.; R. v. Judge Pugh;Ex parte Graham [1951] 2 All. E.R. 307 at p. 308; R. v. Northumberland Compensation Appeal Tribunal; Ex parte Shaw [1952] 1 K.B. 338; and Seereelall Jhuggroo v. Central Arbitration Control Board [1953] A.C. 151, P.C.
+In my view, the question whether or not there is jurisdiction ab initio, or whether there is excess of B jurisdiction by an inferior court or merely an error within its jurisdiction is determined only by construing the Act conferring the jurisdiction. Furthermore, where the question of jurisdiction does not depend on the truth or falsehood of the charge, but upon its nature, it must be determined on the commencement, and not at the conclusion of the inquiry. And this applies to civil as well as criminal trials.
+In this case, there is no question that the learned trial chief magistrate had competent jurisdiction to C try the offence of official corruption as laid in count 1 of the summons. But the same cannot be said of the offence allegedly committed by the accused under section 3 (c) of the National Security Act. In my judgment, the purported trial and conviction of the accused in respect of count 2, that is, an offence under section 3 (c) of the National Security Act by the chief magistrate resulted in a nullity because there never was any jurisdiction at all. D
+Indeed, the learned chief magistrate realising his apparent usurpation of jurisdiction tried to salvage the erroneous assumption of jurisdiction by committing the accused to the High Court for sentence in respect of count 2 only. But as I have earlier said, by assuming jurisdiction which he did not possess, the proceedings right from day one when he took the accused's plea in respect of this E count were obviously coram non judice and the conviction noted against the accused was of no effect and void ab initio. No sentence therefore could be passed on the accused in consequence of such void proceedings.
+Finding himself in a quandary, the learned chief magistrate on 12 August 1991 addressed a letter to the Registrar and Master of the High Court on the issue. The letter was in the following terms: F
+"re:- THE STATE VERSUS
+
+KEBAKILE MATERE CRBG 507/89
+In this case I thought a note to the Honourable the Chief Justice is necessary to indicate Lack of Jurisdiction in respect of a charge that should not have been instituted in the Magistrate's Court. G
+The Attorney-General, the trial Magistrate (myself) and defence, (all) did overlook the maximum penalty provided for the offence under Section 3 (c) of the National Security Act Cap. 23:01 which is 30 years' imprisonment, and which, therefore, has the effect of excluding the offence from the jurisdiction of Chief Magistrate in terms of Section 60 of the Magistrates' Court Act. H
+It is upon the belated realization of that fundamental irregularity that I did not pass sentence on count two; and my remarks on record that I would commit the accused to the High Court for sentencing should be ignored.
+The delay in despatching the file to the High Court for review is on account of the record having to be re-typed over and over again after corrections. This is regretted." A In my view, the contents of this letter evince the muddle and confusion surrounding the whole trial and put the jurisdictional incompetence to adjudicate on the offence laid in count 2 of the summons beyond a pale of doubt.
+While conceding to lack of jurisdiction by the chief magistrate in respect of count 2, Mr. Motsamai, learned counsel who appeared for the State-respondent contended that any declaration of nullity in respect of count 2 should not affect the trial, conviction and sentence of 35 months' imprisonment B (nine months conditionally suspended) imposed on the accused in respect of count 1 over which the chief magistrate had jurisdiction. In short, what the learned State Counsel was asking this court to do was to sever the proceedings in respect of offences jointly tried. I cannot accede to this invitation however attractive it may seem. A perusal of the evidence led at the trial shows how inextricably C bound the two charges were. The two offences were founded on the same facts or at the least, formed or were part of a series of offences committed in the course of one transaction.
+In my judgment, once the chief magistrate assumed jurisdiction which he did not possess by taking the plea of the accused in respect of an offence over which he had no power to try, all subsequent proceedings including those which but for joinder in the same summons he had jurisdictional D competence to proceed with, are null and void.
+I therefore deem it unwise to attempt at any severance but would in the circumstance of this case declare the whole trial a nullity. The accused is therefore discharged.
+E Trial declared a nullity.
+
+Accused discharged. E.K.T.
