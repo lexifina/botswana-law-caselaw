@@ -1,0 +1,28 @@
+---
+court: "Courts of Botswana"
+date: 1990-08-06
+number: ""
+url: "http://www.elaws.gov.bw/rep_export.php?id=2614&type=pdf"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "TSHUPO AND OTHERS v. THE STATE 1991 BLR 230 (HC) Citation: 1991 BLR 230 (HC) Court: Aboagye J Case No: Judge: Aboagye J Judgement Date: June 11, 1991"
+date_basis: "date of delivery stated in the judgment"
+archived_copy: "https://web.archive.org/web/20170224185957/http://www.elaws.gov.bw/rep_export.php?id=2614&type=pdf"
+---
+
+# TSHUPO AND OTHERS v. THE STATE 1991 BLR 230 (HC) Citation: 1991 BLR 230 (HC) Court: Aboagye J Case No: Judge: Aboagye J Judgement Date: June 11, 1991
+
+(Courts of Botswana, 1990-08-06)
+
+Aboagye J. The appellants were jointly charged with the offences of: (i) robbery, (ii) office breaking and theft, and (iii) malicious damage to property, contrary to section 292 (1) and (2), section 302 (a) and section 333 (1) of the Penal Code (Cap. 08:01). They appeared before the learned chief magistrate in Francistown on 22 June 1990, E pleaded not guilty to all the charges, and the case was adjourned to 5 July 1990 for mention. On the application of the prosecutor they were remanded in custody. They all applied for bail on the adjourned date when the case was further adjourned to 23 July 1990. Their applications were opposed by the prosecutor and each appellant was further remanded in custody until 19 July 1990. The record does not disclose what happened on the last F mentioned date. As soon as the appellants appeared before the court on 23 July 1990 they applied to the learned chief magistrate to recuse himself alleging that he was siding with the prosecution. Their application was refused as being without merit. Having lost their application the appellants informed the learned magistrate that they would not remain in the dock for the trial and walked out of it. An application was made by the public prosecutor G for the trial to proceed in the absence of the appellants but the learned magistrate stood the case down for 15 minutes to allow the appellants to reconsider their stand. The appellants then left the court and when they refused to go back for the trial the learned magistrate sent out the court interpreter to find out from them what they proposed to do. He returned with a report that the appellants did not want to appear before the court. Upon H that report the public prosecutor renewed his application for the appellants to be tried in absentia under section 178 (1) of the Criminal Procedure and Evidence Act (Cap. 08:02) which says:
+
+"Every criminal trial shall take place, and the witnesses shall, except where otherwise expressly provided by this Act or any other law, give their evidence viva voce , in open court in the presence of the accused, unless he so conducts himself as to render the continuance of the proceedings in his presence impracticable. In that event the court may A order him to be removed and may direct the trial to proceed in his absence."
+The following was the learned chief magistrate's ruling on the application:
+"The accused have refused to face their trial. They have not only walked out of the dock but have also walked out of the court house B defying the authority of court. They have conducted themselves in such a manner to render the continuance of proceedings in their presence impracticable. I direct that the accused be remanded to [sic.] custody and also order the trial to proceed in their absence in terms of section 178 (1) of the Criminal Procedure and Evidence Act." C
+On the face of section 178 (1) of the Criminal Procedure and Evidence Act (Cap. 08:02) an accused person who so conducts himself that he cannot be tried with him in court should not expect his trial to be abated. However, as was held by Tindall J. in R. v. Pauline 1928 T.P.D. 643 at p. 646 and adopted in Mafunye v. The State [1990] B.L.R. 474 at p. 476d that: D
+"before an accused person is ordered out of court during his trial it is desirable to warn him of the consequences of his conduct, namely, that if he persists in disrupting the proceedings he would be removed from the court and the trial continued in his absence. He is also to be afforded an opportunity, at the close of the case for the prosecution, to put up his defence." E
+The learned chief magistrate should have warned the appellants of the consequences of their refusal to appear before him for their trial and, at the close of the case for the prosecution, afforded them opportunity to put up their defence. This, he failed to do and proceeded with the trial and reserved judgment to 6 August 1990. On 17 F August 1990 they were sentenced to various prison terms ranging from two to six years. By remanding the appellants in custody and commencing the trial immediately thereafter the learned chief magistrate rendered it almost impossible for them to change their minds and participate in their trial. Having remanded the appellants in custody the trial should have been postponed for them to get the chance to reflect on their conduct. G
+The trial of the appellants cannot be described as satisfactory. Their appeals are therefore allowed and their convictions and sentences quashed. They are to be retried by
+
+another magistrate. Should they be convicted at the retrial the period during which they have been in prison should be taken into consideration in passing sentence over them. H
+Appeal allowed. Conviction and sentences quashed. Trial denovo ordered.
+M.S.S.
