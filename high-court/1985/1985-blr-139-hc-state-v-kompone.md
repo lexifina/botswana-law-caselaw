@@ -1,0 +1,20 @@
+---
+court: "High Court of Botswana"
+date: 1985-03-21
+number: "1985 BLR 139 (HC)"
+url: "http://www.elaws.gov.bw/rep_export.php?id=2254&type=pdf"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "STATE v. KOMPONE"
+citation: "1985 BLR 139 (HC)"
+judge: "O'Brien Quinn CJ"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170223164727/http://www.elaws.gov.bw/rep_export.php?id=2254&type=pdf"
+---
+
+# STATE v. KOMPONE
+
+1985 BLR 139 (HC) (High Court of Botswana, 1985-03-21)
+
+O'BRIEN QUINN C.J. The accused was convicted, on his own plea of guilty, to hunting without a licence contrary to section 15(1) and (2)(a) of the Fauna Conservation Act (Cap. 38:01) (1973 Rev.) and, on his own plea of guilty, to the possession of arms and ammunition without a licence contrary to section 9(1) and (5) of the Arms and Ammunition (Cap. 24:01) (1973 Rev.), and was sentenced on the first count to a fine of P50 or, in default of payment, to imprisonment for
+
+one month, and was sentenced on the second count to five years' imprisonment of which four and a half years were conditionally suspended for two years, and the rifle and ammunition the possession of which were the basis of the second count were ordered to be forfeited. I set the case down for hearing on two points: (1) The particulars of offence on the second count stated that the accused was found: "in possession of a Smirnoff rifle which is a war rifle No. 21303616 without permit or licence and seven rounds of ammunition" but there was nothing before the magistrate to indicate that the weapon concerned came within the meaning of subsection (5) of section 9, of section 2 or of section 23 of the Arms and Ammunition Act (Cap. 24:01); and (2) If it had been established that an offence contrary to section 9(5) of Cap. 24:01 had been committed then was the trial magistrate entitled to suspend the sentence, in part or in whole, having regard to the terms of the Second Schedule to Cap. 08:02 which forbids the suspension of a sentence for an offence in respect of which a minimum punishment is by law imposed? In argument, Mr. Somolokae drew my attention to Molale v. The State 1982 (1) B.L.R. 123 and to State v. Tuelo, High Court (Review Case No. 35 of 1982), unreported. These two decisions are very much in point, particularly the decision of Corduff J. in State v. Botsogang Tuelo, and I consider that apart from the fact that, in the instant case, reference was made to section 9(1) as well as to section 9(5), the cases are on all fours and I adopt the reasoning in that case. In my view, the accused was not given sufficient notification of the nature of the charge laid against him and the particulars given by the police prosecutor were not sufficient to show that the rifle in question came within the meaning of section 2, section 9(5) or section 23 of the Arms and Ammunition Act. In these circumstances I cannot hold that the accused properly pleaded guilty to the charge as laid on the second count, and I set aside the conviction and sentence. I would just point out in addition that as the sentence under section 9(5) of Cap. 24:01 is a minimum sentence of five years' imprisonment the trial magistrate had no power to suspend any of it by virtue of the terms of the Second Schedule to Cap. 08:02 but, as I have set the conviction and sentence aside, the point does not now arise. With regard to the rifle in question I confirm its forfeiture on the first count. I, therefore, confirm the conviction and sentence on the first count, set aside the conviction and sentence on the second count and confirm the order of forfeiture. I explained this to the accused in open Court yesterday and this judgment sets out my reasons therefor. Conviction and sentence on first count affirmed. Conviction and sentence on second count set aside. Order of forfeiture on second count affirmed. S. M. A. S.
