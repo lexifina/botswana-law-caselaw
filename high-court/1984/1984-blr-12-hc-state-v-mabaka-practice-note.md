@@ -1,0 +1,20 @@
+---
+court: "High Court of Botswana"
+date: 1984-01-12
+number: "1984 BLR 12 (HC)"
+url: "http://www.elaws.gov.bw/rep_export.php?id=1830&type=pdf"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "STATE v. MABAKA (PRACTICE NOTE)"
+citation: "1984 BLR 12 (HC)"
+judge: "O'Brien Quinn CJ"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170223171046/http://www.elaws.gov.bw/rep_export.php?id=1830&type=pdf"
+---
+
+# STATE v. MABAKA (PRACTICE NOTE)
+
+1984 BLR 12 (HC) (High Court of Botswana, 1984-01-12)
+
+O'Brien Quinn C.J. The accused was originally charged on 20 September 1983 with the offence of office breaking and theft contrary to section 307(a) as read with section 276 of the Penal Code (Cap. 08:01) (1973 E Rev.) but, after he had pleaded guilty to that charge, an adjournment was granted and, on 18 October 1983, a new charge sheet was presented which set out two offences, namely, one of office breaking contrary to section 307 of the Penal Code and one of theft common contrary to section 276 of the Penal Code to both of which offences the accused pleaded guilty. F Such a procedure was irregular. The charge as originally laid was correct, as is obvious from the wording of section 307(a) itself; the only thing wrong with it being the reference to section 276 of the Penal Code which words were surplusage. The police prosecutor and the magistrate would do well to read and study R. v. Rantololoktane 1964-67 B.L.R. 76 where the exact same error took place and was corrected by Weston C.J. I G would, however, draw attention to the fact that the headnote in that case is wrong as it refers to "Housebreaking and Theft" when it should have referred to breaking into a building and committing certain offences therein. Housebreaking or burglary may be committed without any theft being committed; all that is required is that a building, tent or vessel used as a human dwelling be broken into or out of with intent to commit an offence punishable with death or with imprisonment for three years or more. The practice of charging burglary or H housebreaking and theft as a composite offence appears to have crept in as a result of the error in the headnote of R. v. Rantololoktane 1964-67 B.L.R. 76, despite the fact that in R. v. Elishabe 1964-67 B.L.R. 37 it was held that, while burglary or housebreaking and a connected theft could be charged as a composite offence, the better way to proceed was to charge 1984 BLR 13the offences severally in two different counts. I have drawn attention to this anomaly before in Makwekwe and A Another v. The State, High Court (Criminal Appeal No. 273 of 1982), unreported and State v. Roy Khupe, High Court (Review Case No. 425 of 1982), unreported where I also set out how such a charge should be laid following the Third Schedule to the Criminal Procedure and Evidence Act (Cap. 08:02). (1973 Rev.).To revert to the instant case, the first charge sheet was correct except for the surplusage which I have mentioned and the second charge sheet was wrong. However, as the accused had pleaded guilty on both B occasions there is no doubt that he was not prejudiced by the error.However, there should have been one sentence only, and I uphold the sentence of 18 months and apply it to the offence of office breaking and theft while setting aside the sentence of eight months for the theft.With regard to the sentence of corporal punishment under the provisions of section 301(3) of Cap 08:02, I set it C aside in view of the decision of the Court of Appeal in Petrus and Another v. The State reported at p. 14 post and substitute six strokes of
+
+the cane in accordance with section 61 of the Magistrates' Courts Act (Cap. 04:04) (1973 Rev.) therefor. I also confirm the compensation order made in favour of the Postal Administration and the order for the destruction of the iron bar used in the commission of the offence. D E. K. T.
