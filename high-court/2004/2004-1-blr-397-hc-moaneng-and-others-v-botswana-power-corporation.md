@@ -1,0 +1,52 @@
+---
+court: "High Court of Botswana"
+date: 2004-06-07
+number: "Misca No F197 of 1999"
+url: "http://www.elaws.gov.bw/desplaylrpage.php?id=828&dsp=2"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "MOANENG AND OTHERS v BOTSWANA POWER CORPORATION"
+citation: "2004 (1) BLR 397 (HC)"
+judge: "Gaongalelwe J"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170206212253/http://www.elaws.gov.bw/desplaylrpage.php?id=828&dsp=2"
+---
+
+# MOANENG AND OTHERS v BOTSWANA POWER CORPORATION
+
+2004 (1) BLR 397 (HC), Misca No F197 of 1999 (High Court of Botswana, 2004-06-07)
+
+GAONGALELWE J:
+
+This is one matter whose developments can only be described as rather peculiar. The matter was commenced by a notice of motion which was registered in the High Court registry on 10 December 1999. By court order pronounced on 18 August 2000 the matter was referred to trial, it being directed that the papers filed were to stand as pleadings. On 19 day of November 2001 the trial commenced before Mwaikasu J, as he then was. After the close of the applicants' case there was an application for absolution from the instance. The ruling in respect of this application was delivered on 17 May 2002 the outcome being that the application for absolution from the instance was dismissed, the court finding that the respondent had a case to answer, It appears whilst the delivery of this ruling was pending, Mwaikasu J left this jurisdiction.
+
+On 26 January 2003 the matter was called before Phumaphi J and the trial proceeded with the respondent opening its case and the trial continued to its conclusion. From the record it appears none of the attorneys raised any point of objection to the trial which had commenced before one judge continuing before a different judge. In court I asked both attorneys to confirm whether the record reflects the true position and they both did confirm that to be the correct position. In fact both attorneys conceded that they almost urged the court to continue the trial from where it had stopped, it being their view then that no prejudice would be caused to any of the parties. Judgment was delivered on 16 May 2003 in which the applicants emerged successful on their claims. Subsequently the respondent noted an appeal to the Court of Appeal which appeal managed to find its way into the Court of Appeal roll of the January 2004 session.
+
+The appeal was listed to be argued before the Court of Appeal on 20 January 2004. On that day the Court of Appeal made the following order:
+
+'The proceedings in the High Court are declared a nullity and the order is set aside. There will be no order as to costs both in the High Court and in this Court.'
+
+From the enquiries made through the respective attorneys as well as the court staff the order quoted above is the sole embodiment of the decision of the Court of Appeal as there is no elaborate ruling on this issue of declaring the proceeding a nullity.
+
+The matter came before me on 26 April 2004 having been set down on behalf of the applicants for the trial to commence de novo. At the commencement of the hearing Mr Tafa for the respondent raised a point in limine the thrust of which is that as the Court of Appeal order states that the 'Proceedings' in the High Court are declared a nullity the applicants can not simply embark on a trial de novo on the papers filed in respect of the very proceedings which were declared a nullity. His contention was that for the applicants to proceed they are to start the entire process de novo filing and serving the pleadings afresh. He submitted that this was so in view of the fact that the entire proceedings in respect of Misca F197/1999 were declared a nullity hence the proceedings were dead. Before I proceed I must mention that in answer to the question that I posed both attorneys were ad idem that the proceedings of the High Court were so declared a nullity on account of the irregularity which occurred by reason of one judge having heard the applicants' case and another having continued the hearing from the respondent's case up to the conclusion of the trial. After hearing arguments I was availed a copy of the Court of Appeal file and from perusing the same I was satisfied as well that the point was the only one which could have caused concern to the Court of Appeal. There is some disagreement as to whether the point was raised by the Court of Appeal mero motu or whether it was raised by the appellant's counsel but for purposes of determining the points raised in limine the issue of who raised the point is not material. It will be remembered that there is no reasoned ruling from the Court of Appeal from which one could infer what is meant by 'Proceedings' in the order. The respondent's attorney submitted that the word 'Proceedings' does not mean trial but that it means the entire process right from the papers instituting action whether such papers be in the form of a summons or notice of motion up to the judgment. He said on that basis if the proceedings have been declared a nullity the only way of reviving the suit is by instituting a fresh action. Mr Moupo for the applicants countered by submitting that in the context of what had happened in the High Court the word 'Proceedings' here means trial. Counsel for the respondent inter alia cited the case of S v Sexwale and Another 1978 (2) SA 363 (T). At p 365 of the judgment it is stated thus:
+
+'I stress that what is to be continued in terms of the wording of the Act is not a trial but the criminal proceedings. The trial as such is only part of the total criminal proceedings. The criminal proceedings commence either with the preparatory examination or the serving of the indictment in the case of a summary trial.'
+
+Without in any way casting any doubt on the correctness of the above definition of the word 'Proceedings' nor doubting the applicability of the definition to our laws in an appropriate case I must point out that the above is a definition in terms of a particular statute. The definition therefore would be for purposes of that statute. To do justice to the matter I must also look at the general meaning of the word 'Proceedings'. In the case of Manufacturers Hanover Trust Co and Another v The Fund Constituting the Proceeds of the Sale of the MV Ocean Runner (Dubai Drydocks, Interested Party): The MV Ocean Runner 1994 (4) SA 692 (C) the court dealt with the meaning of the word 'Proceedings' in relation to a statute in which the word was not defined in relation to the particular statute. The court held that the meaning of the word 'Proceedings' is wide and indefinite. On that basis it is only proper that the meaning of the word should be derived from the context in which it was used. In the case of Firestone South Africa (Pty) Ltd v Genticuro AG 1977 (4) SA 298 (A) at p 304 Trollip J said:
+
+'The basic principles applicable to construing documents also apply to the construction of court's judgment or order: The court's intention is to be ascertained primarily from the language of the judgment or order as construed according to the usual well known rules.'
+
+Further down on the same page his Lordship clarified the position relating to a situation where it is not clear what the order encompasses. In this regard it is stated:
+
+'But if any uncertainty in meaning does emerge, the extrinsic circumstances surrounding or leading up to the court's granting the judgment or order may be investigated and regarded in order to clarify it, for example, if the meaning of a judgment or order granted on appeal is uncertain, the judgment or order of the court a quo and its reasons therefore, could be used to elucidate it.'(My emphasis.)
+
+See also Garlick v Smartt and Another 1928 AD 82 at p 87. The question now is whether in the present case having in mind what led the Court of Appeal to declare the proceedings a nullity can it reasonably be inferred that the Court of Appeal intended to declare the pleadings a nullity as well or whether its intention was only to declare the trial a nullity. On the basis that principles applicable to interpretation of statutes are applicable in interpretation of court orders I must refer to the book of Maxwell on Interpretation of Statutes (11th ed) at p 193 where it is stated thus:
+
+'Whenever the language of the legislature admits two constructions and, if construed in one way, would lead to injustice, the courts act upon the view that such result could not have been intended, unless the intention had been manifested in express terms.'
+
+The same would apply where the consequence of adopting one of the two possible interpretations would lead to an absurdity inconvenience or hardship to one of the parties.
+
+On the strength of the principles of interpretation outlined above, I am of the view that no cause has been shown for the view that the Court of Appeal could have intended to declare the pleadings a nullity. Where a matter is part heard before a judge it is an irregularity for the hearing to continue before another judge the proper thing being to start the trial de novo. This is so mainly on account of the fact that the second judge would not have observed and made any impression regarding the witnesses who testified before the first judge. This in my view has nothing to do with pleadings which would remain the same. Besides it has emerged from Mr Moupo's submission that the applicants' cause of action arose prior to 1999 and if they are required to institute the action de novo they would be barred by operation of the concept of prescription. If they are exposed to barring by prescription that would no doubt cause an absurdity, hardship and injustice. It is my firm view that the Court of Appeal could not have intended and did not intend to expose the applicants to the risk of prescription on account of an irregularity which was not their doing. I therefore believe I am correct in adopting the interpretation to the Court of Appeal order which does not lead to any hardship and injustice in respect of any of the parties.
+
+In the premises the point raised in limine by the respondent is dismissed and only the trial is to commence de novo on the pleadings already filed. Costs of dealing with the point in limine are to be in the cause.
+
+Point in limine dismissed.
