@@ -1,0 +1,36 @@
+---
+court: "High Court of Botswana"
+date: 1973-10-26
+number: "1974 (1) BLR 57 (HC)"
+url: "http://www.elaws.gov.bw/desplaylrpage.php?id=1635&dsp=2"
+source: "Botswana Law Reports as published free by the Administration of Justice on e-Laws (www.elaws.gov.bw), Internet Archive copy; judgment text and official particulars only"
+title: "MASWIKITI v. MASWIKITI"
+citation: "1974 (1) BLR 57 (HC)"
+judge: "Rooney J"
+date_basis: "date of judgment"
+archived_copy: "https://web.archive.org/web/20170206170525/http://www.elaws.gov.bw/desplaylrpage.php?id=1635&dsp=2"
+---
+
+# MASWIKITI v. MASWIKITI
+
+1974 (1) BLR 57 (HC) (High Court of Botswana, 1973-10-26)
+
+Rooney, J.
+This is an appeal made to this Court under section 34 (4) of the Customary Courts Proclamation 1961. The dispute between the parties came before the Senior Customary Court of the Bamangwato tribe at Serowe on 24th August, 1972. At that hearing the present Appellant was the Complainant, the opposite party being his elder brother, Modongo, the true Respondent in these proceedings. The Appellant alleged that he had been told to give twenty-five beasts to his mother, Mavundu.
+Although it is not clear from the record it is likely that the proceedings before the Senior Customary Court were by way of appeal from a decision of a Lower Customary Court. In any event, the Senior Customary Court heard the case de novo and listened to witnesses and to submissions made by the parties themselves.
+It appears that in 1953 the Estate of the father of the two contending litigants was divided. The Appellant came from the Union of South Africa, where he was then living, to attend to this division and immediately thereafter he returned to South Africa where he remained for about five years. The widow's share of the inheritance was seven beasts. The Respondent contended that these animals were kept with the Appellant's cattle at the latter's cattle post in accordance with the custom which
+
+1974 (1) BLR 58
+ROONEY J
+conferred upon a younger son the responsibility of looking after his mother's cattle.
+The Appellant on the other hand denied all knowledge of his mother's cattle and said that no one had ever claimed they were in his possession during the intervening years until a dispute arose between the Respondent and himself in respect of some other matter in 1970. The Senior Customary Court having considered the evidence decided that the Appellant had in fact received his mother's cattle and he should now return to her twenty-five head, representing the original cattle and the estimated natural increase in her herd since they were first handed over to him in 1953.
+The Appellant appealed to the Subordinate Court where he was represented by an Attorney. No application for a re-hearing was made to the Subordinate Court which considered the record of the proceedings before the Senior Customary Court and decided that the judgment of the Senior Customary Court should be upheld as there was no reason to interefere with its decision.
+It was again urged before this Court that the decision of the Senior Customary Court on the facts was wrong and should be reversed. No challenge was made as to the accuracy of the record of the proceedings in the Senior Customary Court. That record discloses that witnesses were produced who, if believed, supported the findings of that Court.
+A Customary Court is not bound by the law relating to evidence or procedure. Section 43 of the Proclamation reads as follows-
+"Except where the context otherwise requires, the provisions of any other law in force in Botswana relating to evidence or procedure in civil or criminal proceedings shall not have any application to the proceedings of a Customary Court or to proceedings transferred to a Subordinate Court under section 29, to revisory proceedings in a Subordinate Court under section 31 or appellate proceedings therein under section 34."
+A Customary Court arrives at its decision on a question of fact by methods which differ from those employed in ordinary civil courts. The witnesses are questioned and the problem discussed and considered fully and openly. There is nothing in the record which suggests that the Customary Court ignored any portion of the evidence or reached its conclusion on evidence which was not before it.
+The general rule is that an appellant tribunal will not set aside a judgment of an inferior court based upon fact unless it is satisfied that the decision is wrong. In Bitcon v. Rosenberg 1936 AD 380 Wessels, C.J. at 395 said-
+"It has repeatedly been laid down by this Court that it will not readily set aside the finding of a Provincial Division or of a
+ single Judge who hears a trial case where the finding is one purely of fact. It is true that an appeal is a re-hearing of the case, but as said by Lord Sankey in Powell and wife v. Streatham Manor Nursing Home (1935, A.C., at p. 249): 'It is perfectly true that an appeal is by way of re-hearing, but it must not be forgotten that the Court of Appeal does not re-hear the witnesses. It only reads the evidence and re-hears the counsel. Neither is it a re-seeing Court .... On an appeal against a judgment of a Judge sitting alone the Court of Appeal will not set aside the judgment unless the appellant satisfies the Court that the Judge was wrong and that his decision ought to have been the other way. Where there has been a conflict of evidence the Court of Appeal will have special regard to the fact that the Judge saw the witnesses.' Lord Sankey quotes with approval the remarks of Lord Shaw in Clarke v. Edinburgh Tramways Co. (1919, S.C. H.L. 35, 36) where he says: 'In my opinion the duty of an Appellate Court in those circumstances is for each Judge of it to put to himself, as I now do in this case, the question "am I - who sit there without those advantages sometimes broad and sometimes subtle - which are the privileges of the Judge who heard and tried the case, in a position, not having those privileges to come to a clear conclusion that the Judge who had them was plainly wrong?" If I cannot be satisfied in my own mind that the Judge with those privileges was plainly wrong, then it appears to me to be my duty to defer to his judgment.' I quote the above because it is a very recent and forceful expression by the House of Lords of a principle which this Court has adopted in the several cases quoted from the bar, e.g., National Employers Mutual General Insurance Association v. Gany (1931, A.D. 187, at p. 199); Estate Kaluza v. Brauer (1926, A. D. 243). "
+Section 43 of the Proclamation applies to this Court when it is exercising appellate jurisdiction under section 34. The ordinary law relating to evidence or procedure does not apply. I do not regard the proper approach of a Court sitting on appeal as being part of either the law of evidence or the law of procedure. Therefore, the Court in considering an appeal on a question of fact cannot depart from the general rule applicable to all other cases and must follow the principles enunciated by Wessels, C.J. in the above quoted case.
+I am unable to hold that the Subordinate Court was wrong when it held that there were no grounds for interfering with the decision of the Senior Customary Court, and consequently this Appeal is dismissed with costs.
