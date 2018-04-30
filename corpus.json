@@ -1,0 +1,11 @@
+{
+  "path": "botswana/national/caselaw",
+  "name": "Botswana: case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "bw/national/caselaw",
+  "coverage": "3,730 judgments of the Court of Appeal, High Court, Industrial Court and Land Tribunal of Botswana, one file and one commit each, dated the day of judgment",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the judgments are reused under are in LICENSE."
+}
